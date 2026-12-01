@@ -4,15 +4,18 @@ A collection of labs and notes for practicing Linux system administration.
 
 ## Contents
 
-| No. | Topic                                                                  | Description                                           |
-| ---:| ---------------------------------------------------------------------- | ----------------------------------------------------- |
-| 00  | [Machine preparation](labs/00-machine-preparation/README.md)           | Machine, network, user, file and snapshot preparation |
-| 01  | [System information and SSH](labs/01-system-information-ssh/README.md) | System information, SSH and key-based authentication  |
-| 02  | [Users and groups](labs/02-users-and-groups/README.md)                 | User accounts, groups and group membership            |
-| 03  | [Environment variables](labs/03-environment-variables/README.md)       | Environment variables and shell profiles              |
-| 04  | [Network administration](labs/04-network-administration/README.md)     | Network interfaces, IP addressing, DNS and firewall   |
-| 05  | [Packages and services](labs/05-packages-and-services/README.md)       | Packages, systemd, Apache and Nginx                   |
-| 06  | [NFS](labs/06-nfs/README.md)                                           | NFS exports and mounts                                |
+| No. | Topic                                                                    | Description                                                               |
+| ---:| ------------------------------------------------------------------------ | ------------------------------------------------------------------------- |
+| 00  | [Machine preparation](labs/00-machine-preparation/README.md)             | Machine, network, user, file and snapshot preparation                     |
+| 01  | [System information and SSH](labs/01-system-information-ssh/README.md)   | System information, SSH and key-based authentication                      |
+| 02  | [Users and groups](labs/02-users-and-groups/README.md)                   | User accounts, groups and group membership                                |
+| 03  | [Environment variables](labs/03-environment-variables/README.md)         | Environment variables and shell profiles                                  |
+| 04  | [Network administration](labs/04-network-administration/README.md)       | Network interfaces, IP addressing, DNS and firewall                       |
+| 05  | [Packages and services](labs/05-packages-and-services/README.md)         | Packages, systemd, Apache and Nginx                                       |
+| 06  | [NFS](labs/06-nfs/README.md)                                             | NFS exports and mounts                                                    |
+| 07  | [Logical Volume Management](labs/07-lvm/README.md)                       | LVM, logical volumes, volume groups and filesystem resizing *in progress* |
+| 08  | [Basic Bash scripting](labs/08-bash-basic/README.md)                     | Basic archiving, remote execution and file transfers *in progress*        |
+| 09  | [Bash scripting — error handling](labs/09-bash-error-handling/README.md) | Input validation, error handling and script reliability *in progress*     |
 
 ## Execution order
 

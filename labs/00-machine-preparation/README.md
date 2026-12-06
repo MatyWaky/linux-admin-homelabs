@@ -176,14 +176,14 @@ ip a
 ip route
 ```
 
-## Task 3 - Install Apache, Vim and Curl
+## Task 3 - Install necessary packages
 
-Install Apache and Vim on each server, enable and start Apache service and verify that the service is running and enabled.
+Install apache, vim, curl, fdisk, lvm, rsync on each server, enable and start Apache service and verify that the service is running and enabled.
 
 ### Debian/Ubuntu
 
 ```bash
-sudo apt install apache2 vim curl
+sudo apt install apache2 vim curl fdisk lvm2 rsync
 
 sudo systemctl enable apache2 --now
 
@@ -194,7 +194,7 @@ systemctl is-enabled apache2
 ### Rocky Linux
 
 ```bash
-sudo dnf install httpd vim curl
+sudo dnf install httpd vim curl fdisk lvm2 rsync
 
 sudo systemctl enable httpd --now
 
@@ -344,7 +344,29 @@ ls -ld /home/env-lab
 ls -l /home/env-lab
 ```
 
-## Task 8 - Snapshot
+## Task 8 — Additional Disks
+
+In your hypervisor, add two additional virtual disks to the Debian server (`192.168.1.190`), if supported by your environment:
+
+- Disk 1: 10 GB
+
+- Disk 2: 5 GB
+
+Both disks must be completely uninitialized and contain no partitions or filesystems. Do not initialize, partition, format, or mount them.
+
+These disks will be used in the following labs to practice LVM operations.
+
+Verify that the disks are visible to the system:
+
+```bash
+lsblk -o NAME,SIZE,TYPE,FSTYPE,MOUNTPOINTS
+```
+
+Identify the two newly added disks by their size and verify that they have no partitions, filesystems, or mount points.
+
+> **Important:** Device names may vary depending on the order in which the system detects disks. Always identify the correct disk before performing storage operations. Do not rely on example device names.
+
+## Task 9 - Snapshot
 
 After all three servers have been prepared successfully, take a snapshot of each virtual machine in the hypervisor.
 

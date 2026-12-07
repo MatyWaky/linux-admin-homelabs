@@ -71,3 +71,32 @@ Verify that you can connect without entering the account password.
 > - Keep your `private key` secure. Anyone with access to it may be able to authenticate as you.
 >
 > - If you configured a passphrase, you may still be prompted to enter it when using the key. This is different from being asked for the remote account password.
+
+## Task 3 — Change the Hostname
+
+Change the hostname on each server according to its Linux distribution.
+
+### Solution
+
+On each server, run:
+
+```
+sudo hostnamectl set-hostname homelab-<distro>
+```
+
+Replace `distro` with the appropriate distribution name, for example:
+
+- `homelab-debian`
+
+- `homelab-ubuntu`
+
+- `homelab-rocky`
+
+### Verification
+
+```
+hostnamectl
+hostname
+```
+
+Confirm that the hostname has been changed correctly.

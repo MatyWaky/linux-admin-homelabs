@@ -178,12 +178,12 @@ ip route
 
 ## Task 3 - Install necessary packages
 
-Install apache, vim, curl, fdisk, lvm, rsync on each server, enable and start Apache service and verify that the service is running and enabled.
+Install necessary packages on each server, enable and start Apache service and verify that the service is running and enabled.
 
 ### Debian/Ubuntu
 
 ```bash
-sudo apt install apache2 vim curl fdisk lvm2 rsync
+sudo apt install apache2 vim curl fdisk lvm2 rsync zip
 
 sudo systemctl enable apache2 --now
 
@@ -194,7 +194,7 @@ systemctl is-enabled apache2
 ### Rocky Linux
 
 ```bash
-sudo dnf install httpd vim curl fdisk lvm2 rsync
+sudo dnf install httpd vim curl fdisk lvm2 rsync zip
 
 sudo systemctl enable httpd --now
 

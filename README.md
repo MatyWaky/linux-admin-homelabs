@@ -15,7 +15,7 @@ A collection of labs and notes for practicing Linux system administration.
 | 06  | [NFS](labs/06-nfs/README.md)                                             | NFS exports and mounts                                      |
 | 07  | [Logical Volume Management](labs/07-lvm/README.md)                       | LVM, logical volumes, volume groups and filesystem resizing |
 | 08  | [Basic Bash scripting](labs/08-bash-basic/README.md)                     | Basic archiving, remote execution and file transfers        |
-| 09  | [Bash scripting — error handling](labs/09-bash-error-handling/README.md) | Input validation, error handling and script reliability     |
+| 09  | [Bash scripting — improvements](labs/09-bash-improvements/README.md) | Input validation, error handling and script reliability     |
 
 ## Execution order
 

@@ -71,8 +71,7 @@ Example:
 ```bash
 #!/bin/bash
 
-for server in 192.168.1.191 192.168.1.193 192.168.1.195
-do
+for server in 192.168.1.191 192.168.1.193 192.168.1.195; do
     archive=$(ssh user@$server \
         'cd /home/user && \
         archive="$(hostname)_$(date +%F).zip" && \
@@ -118,8 +117,7 @@ Example:
 ```bash
 #!/bin/bash
 
-for archive in *_????-??-??.zip
-do
+for archive in *_????-??-??.zip; do
     hostname="${archive%_????-??-??.zip}"
 
     mkdir -p "archive/$hostname"
